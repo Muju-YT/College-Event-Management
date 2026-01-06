@@ -1,0 +1,183 @@
+/* ============================
+   Student Dashboard Layout
+============================ */
+.dashboard {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ============================
+   Welcome Header
+============================ */
+.dashboard h1 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* ============================
+   Search Box
+============================ */
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #2563eb;
+}
+
+/* ============================
+   Filter Sections
+============================ */
+.filter-box {
+  margin-bottom: 25px;
+}
+
+.filter-box h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #374151;
+}
+
+/* Filter Buttons */
+.filter-box button {
+  margin-right: 10px;
+  margin-bottom: 10px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #2563eb;
+  background-color: white;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.filter-box button:hover {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* ============================
+   Event List Wrapper
+============================ */
+.event-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* ============================
+   Event Card
+============================ */
+.event-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Event Title */
+.event-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+/* Event Info */
+.event-card p {
+  font-size: 14px;
+  margin: 4px 0;
+  color: #4b5563;
+}
+
+/* ============================
+   Status Badges
+============================ */
+.status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  width: fit-content;
+}
+
+.status.upcoming {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status.ongoing {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.status.completed {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* ============================
+   Register Button
+============================ */
+.event-card button {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.event-card button:hover {
+  background-color: #1e40af;
+}
+
+.event-card button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* ============================
+   Responsive Design
+============================ */
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 20px;
+  }
+
+  .dashboard h1 {
+    font-size: 22px;
+  }
+
+  .search-box input {
+    max-width: 100%;
+  }
+}

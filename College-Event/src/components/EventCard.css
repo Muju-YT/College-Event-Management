@@ -1,0 +1,222 @@
+/* EventCard.css */
+
+.event-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  margin: 15px 0;
+  transition: all 0.3s ease;
+  border: 1px solid #e9ecef;
+  position: relative;
+  overflow: hidden;
+}
+
+.event-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.event-card h3 {
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-bottom: 2px solid #f0f2f5;
+  padding-bottom: 8px;
+}
+
+.event-card p {
+  color: #555;
+  margin: 10px 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.event-card strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Seats Section */
+.seats-container {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 15px 0;
+}
+
+.seats-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.seats-info span {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.seats-progress {
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.seats-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4CAF50, #45a049);
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+/* Status Badges */
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-left: 5px;
+}
+
+.status-badge.upcoming {
+  background-color: #e3f2fd;
+  color: #1976d2;
+  border: 1px solid #bbdefb;
+}
+
+.status-badge.ongoing {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #c8e6c9;
+}
+
+.status-badge.completed {
+  background-color: #f5f5f5;
+  color: #616161;
+  border: 1px solid #e0e0e0;
+}
+
+/* Buttons */
+.event-card > button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.event-card > button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a3f8a 100%);
+  transform: scale(1.02);
+}
+
+.event-card > button:disabled {
+  background: linear-gradient(135deg, #cccccc 0%, #999999 100%);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.event-card > button:disabled:hover {
+  transform: none;
+}
+
+/* Admin Buttons */
+.admin-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.admin-buttons button {
+  flex: 1;
+  min-width: 120px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.admin-buttons button:nth-child(1) {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.admin-buttons button:nth-child(1):hover {
+  background-color: #e0a800;
+}
+
+.admin-buttons button:nth-child(2) {
+  background-color: #dc3545;
+  color: white;
+}
+
+.admin-buttons button:nth-child(2):hover {
+  background-color: #c82333;
+}
+
+.admin-buttons button:nth-child(3) {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.admin-buttons button:nth-child(3):hover {
+  background-color: #138496;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .event-card {
+    padding: 15px;
+  }
+  
+  .event-card h3 {
+    font-size: 1.2rem;
+  }
+  
+  .admin-buttons {
+    flex-direction: column;
+  }
+  
+  .admin-buttons button {
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .event-card {
+    margin: 10px 0;
+    padding: 12px;
+  }
+  
+  .seats-container {
+    padding: 10px;
+  }
+  
+  .status-badge {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+  }
+}

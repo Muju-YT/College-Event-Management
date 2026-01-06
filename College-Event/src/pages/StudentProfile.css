@@ -1,0 +1,165 @@
+/* StudentProfile.css */
+
+.profile-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.profile-page h1 {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #eaeaea;
+}
+
+.profile-page h2 {
+  color: #34495e;
+  margin: 30px 0 20px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Student Info Card */
+.student-info {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eaeaea;
+  margin-bottom: 30px;
+}
+
+.student-info p {
+  margin: 12px 0;
+  color: #5d6d7e;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.student-info strong {
+  color: #2c3e50;
+  font-weight: 600;
+  min-width: 120px;
+  display: inline-block;
+}
+
+/* Registered Events Section */
+.profile-page > p {
+  color: #7f8c8d;
+  font-style: italic;
+  text-align: center;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px dashed #d5d8dc;
+}
+
+/* Events List */
+.profile-page ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.profile-page li {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.04);
+  border: 1px solid #eaeaea;
+  transition: all 0.3s ease;
+  border-left: 4px solid #3498db;
+}
+
+.profile-page li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  border-left-color: #2980b9;
+}
+
+.profile-page li strong {
+  color: #2c3e50;
+  font-size: 18px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.profile-page li span {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 8px;
+  background-color: #f8f9fa;
+}
+
+/* Status Colors */
+.profile-page li span[style*="color: green"] {
+  background-color: #d4edda;
+  color: #155724 !important;
+  border: 1px solid #c3e6cb;
+}
+
+.profile-page li span[style*="color: orange"] {
+  background-color: #fff3cd;
+  color: #856404 !important;
+  border: 1px solid #ffeaa7;
+}
+
+.profile-page li span[style*="color: gray"] {
+  background-color: #f8f9fa;
+  color: #6c757d !important;
+  border: 1px solid #e9ecef;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .profile-page {
+    padding: 15px;
+  }
+  
+  .student-info {
+    padding: 20px;
+  }
+  
+  .student-info p {
+    font-size: 15px;
+  }
+  
+  .student-info strong {
+    min-width: 100px;
+  }
+  
+  .profile-page li {
+    padding: 15px;
+  }
+  
+  .profile-page li strong {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-page h1 {
+    font-size: 24px;
+  }
+  
+  .profile-page h2 {
+    font-size: 20px;
+  }
+  
+  .student-info p {
+    margin: 10px 0;
+  }
+  
+  .profile-page li span {
+    font-size: 13px;
+    padding: 3px 10px;
+  }
+}
